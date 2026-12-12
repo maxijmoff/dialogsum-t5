@@ -1,0 +1,5 @@
+model,role,path,learning_rate,batch_size,validation_rougeL_precision,validation_rougeL_recall,validation_rougeL_f1
+T5-small,baseline_lr2e-5_bs4,/kaggle/input/notebooks/zalfazahirah/skenario-2/t5_small_lr_2e-5_bs4_512_adamw_no_gc_es3_epoch_rouge/final_model,2e-05,4,0.3409062739007713,0.35728073011640615,0.33881834903621044
+T5-small,best_by_validation_rougeL_f1,/kaggle/input/notebooks/zalfazahirah/skenario-5/t5_small_lr_5e-5_bs4_512_adamw_no_gc_es3_epoch_rouge/final_model,5e-05,4,0.361935364517542,0.3802935110515581,0.3621511047245517
+T5-base,baseline_lr2e-5_bs4,/kaggle/input/notebooks/naufalnazhifa/skenario-12/t5_base_lr_2e-5_bs4_512_adamw_no_gc_es3_epoch_rouge/final_model,2e-05,4,0.39093960193930055,0.4209878214261525,0.39548845936659743
+T5-base,best_by_validation_rougeL_f1,/kaggle/input/notebooks/naufalnazhifa/skenario-15/t5_base_lr_5e-5_bs4_512_adamw_no_gc_es3_epoch_rouge/final_model,5e-05,4,0.40977153539151395,0.4279663387074017,0.4086240618039771
