@@ -1,0 +1,501 @@
+﻿fname,cluster_id,cluster_name,decision_rule,n_topics_valid,topics,topic1_cluster,topic2_cluster,topic3_cluster
+test_0,1,Plans and Meetings,seri_jarak_centroid,3,communication method | company policy | dictation,0,1,11
+test_1,3,Transportation and Travel,mayoritas,3,public transportation | transportation | discuss transportation,3,3,1
+test_10,3,Transportation and Travel,seri_jarak_centroid,3,sandstorms | natural disaster | discuss sandstorm,11,3,1
+test_100,1,Plans and Meetings,mayoritas,3,presidential election | discuss Obama | president nomination,1,1,1
+test_101,13,Communication and Technology,mayoritas,3,use the ATM | ATM | ATM using,13,13,13
+test_102,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,find a memo | office procedures memo | find a memo,2,12,2
+test_103,9,Food and Household Activities,mayoritas,3,picnic | picnic | picinic invitation,9,9,10
+test_104,10,Social Events and Invitations,seri_jarak_centroid,3,table etiquette | Chinese feast | Chinese table etiquette,9,10,0
+test_105,16,Personal Relationships and Entertainment,mayoritas,3,movie | way of watching movies | film preference,16,6,16
+test_106,1,Plans and Meetings,mayoritas,3,political party | political party | political party,1,1,1
+test_107,17,Mixed Topics B (Services and Situations),mayoritas,3,mistakes in goods | mistakes in goods | damaged delivery,17,17,3
+test_108,12,Complaints and Inquiries,mayoritas,3,robbery | bank robbery | robbery witness,12,5,12
+test_109,10,Social Events and Invitations,mayoritas,3,dinner | dinner | dinner discussion,10,10,10
+test_11,10,Social Events and Invitations,mayoritas,3,birthday present | birthday gift | birthday gift,10,10,10
+test_110,18,Health and Medicine,mayoritas,3,diet | diet | diet changing,18,18,18
+test_111,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,register for class | registration | class registration,17,13,0
+test_112,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,share an umbrella | sharing in the rain | umbrella-sharing,2,17,1
+test_113,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,new car | a new car | a car ride,17,2,2
+test_114,3,Transportation and Travel,mayoritas,3,fire | fire | fire time,3,3,17
+test_115,5,Finance and Transactions,mayoritas,3,payment method | payment | service charge,5,5,13
+test_116,3,Transportation and Travel,mayoritas,3,wash the car | car wash package | car wash package,17,3,3
+test_117,1,Plans and Meetings,mayoritas,3,travel plan | holidays | holiday plan,1,10,1
+test_118,18,Health and Medicine,mayoritas,3,exercise | gym | weight machine,18,4,18
+test_119,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,find a job | the next job | job seeking,2,17,6
+test_12,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,getting caught cheating | failing an exam | exam cheating,6,17,12
+test_120,18,Health and Medicine,mayoritas,3,puppies' care | puppies's care | puppies' care,18,18,18
+test_121,5,Finance and Transactions,mayoritas,3,borrow money | borrow money | money borrowing,5,5,5
+test_122,1,Plans and Meetings,mayoritas,3,charity organization | charity organization | charity organization experience,1,1,0
+test_123,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,make a decision | decision | organization decision,2,12,1
+test_124,4,Accommodation and Hospitality,seri_jarak_centroid,3,order dishes | hotel food | Chinese cuisine,14,4,9
+test_125,10,Social Events and Invitations,mayoritas,3,attend a wedding | wedding | atteding wedding,10,10,10
+test_126,9,Food and Household Activities,mayoritas,3,dessert | dessert | eating dessert,9,9,9
+test_127,19,Job Interviews,seri_jarak_centroid,3,personal experience | interview | personal information,0,19,13
+test_128,10,Social Events and Invitations,mayoritas,3,gift | buy present | selecting gift,10,5,10
+test_129,8,Sports and Leisure,mayoritas,3,sport shoes | Jordan shoes | buying shoes,8,8,5
+test_13,3,Transportation and Travel,mayoritas,3,catching the train | transportation | discuss leaving,3,3,1
+test_130,6,Requests and Directions,mayoritas,3,ask directions | train | getting lost,6,3,6
+test_131,5,Finance and Transactions,mayoritas,3,phased retirement | phased retirement | retirement time,5,5,17
+test_132,0,Work and Education,seri_jarak_centroid,3,type | woman | choosing woman standards,18,16,0
+test_133,3,Transportation and Travel,mayoritas,3,weather | heavy storm | stormy weather,3,3,3
+test_134,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,share | enjoy oneself | sharing time complaint,5,18,17
+test_135,0,Work and Education,mayoritas,3,new school life | new school life | new school life,0,0,0
+test_136,8,Sports and Leisure,mayoritas,3,basketball | basketball | basketball practice,8,8,8
+test_137,6,Requests and Directions,mayoritas,3,ask for help | ask for help | asking for help,6,6,6
+test_138,6,Requests and Directions,mayoritas,3,ask for help | curtain | asking for help,6,9,6
+test_139,10,Social Events and Invitations,mayoritas,3,weekend camping trip | weekend camping trip | schedule checking,10,10,3
+test_14,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,adjust the life | advice | giving advice,17,12,6
+test_140,18,Health and Medicine,mayoritas,3,pregnancy | pregnant | pregnancy test,18,18,18
+test_141,6,Requests and Directions,seri_jarak_centroid,3,teenage daughter | decide about college | children raising,16,6,18
+test_142,6,Requests and Directions,mayoritas,3,unemployment | lose job | job losing,5,6,6
+test_143,5,Finance and Transactions,mayoritas,3,borrow money | borrow money | money borrowing,5,5,5
+test_144,18,Health and Medicine,mayoritas,3,feel sick | sick | fall ill,18,18,18
+test_145,4,Accommodation and Hospitality,mayoritas,3,room reservation | book a room | hotel booking,4,2,4
+test_146,9,Food and Household Activities,mayoritas,3,rent a room | flat | flat hunting,4,9,9
+test_147,6,Requests and Directions,mayoritas,3,blame each other | quarrel | blame each other,6,11,6
+test_148,12,Complaints and Inquiries,seri_jarak_centroid,3,delayed order | computer order | complaint call,1,13,12
+test_149,17,Mixed Topics B (Services and Situations),mayoritas,3,development of newspapers | newspapers | newspaper founding time,17,7,17
+test_15,16,Personal Relationships and Entertainment,seri_jarak_centroid,3,Ruojia is married | surprising news | discuss marriage,16,7,1
+test_150,13,Communication and Technology,mayoritas,3,computer problem | send an email | send an e-mail,13,13,13
+test_151,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,weekend-treat appreciation | a nice weekend | weekend,6,2,1
+test_152,14,Food Ordering,mayoritas,3,food recommendation | Chinese food | food,14,14,14
+test_153,17,Mixed Topics B (Services and Situations),mayoritas,3,employment decision | sales position candidate | sales position,1,17,17
+test_154,13,Communication and Technology,mayoritas,3,crank call | call | silent phone call,13,6,13
+test_155,8,Sports and Leisure,mayoritas,3,music preference | classical music | music,0,8,8
+test_156,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,pursuit of girl | a lovely neighbour | pursue a girl,16,2,2
+test_157,9,Food and Household Activities,mayoritas,3,workplace dressing style | dressing | style of dressing,9,9,17
+test_158,17,Mixed Topics B (Services and Situations),mayoritas,3,career congratulation | setting up office | own law office,8,17,17
+test_159,17,Mixed Topics B (Services and Situations),mayoritas,3,night activity | last night | online,17,17,13
+test_16,6,Requests and Directions,seri_jarak_centroid,3,cruel behaviour | tricking others | prank,18,6,11
+test_160,3,Transportation and Travel,mayoritas,3,sea transportation | transportation | transportation,3,3,3
+test_161,16,Personal Relationships and Entertainment,mayoritas,3,nightmare | nightmare | dream,16,16,16
+test_162,8,Sports and Leisure,mayoritas,3,band forming | starting the band | band,8,17,8
+test_163,16,Personal Relationships and Entertainment,seri_jarak_centroid,3,leisure activity | terrific show | theater,0,16,4
+test_164,5,Finance and Transactions,mayoritas,3,shopping | buying clothing | purchase,15,5,5
+test_165,0,Work and Education,mayoritas,3,office phone | training manuals | send training manuals,13,0,0
+test_166,1,Plans and Meetings,mayoritas,3,vacation plan | vacation plan | vacation,1,1,10
+test_167,3,Transportation and Travel,seri_jarak_centroid,3,airport drop-off | leaving | leave,3,17,6
+test_168,6,Requests and Directions,mayoritas,3,asking the way | showing the way | ask road,6,17,6
+test_169,10,Social Events and Invitations,mayoritas,3,religious pilgrimage | pilgrimage | pilgrimage haj,10,10,10
+test_17,16,Personal Relationships and Entertainment,mayoritas,3,sister | family member | describe a person,16,16,2
+test_170,17,Mixed Topics B (Services and Situations),mayoritas,3,asking the way | showing the way | ask the road,6,17,17
+test_171,6,Requests and Directions,mayoritas,3,going to London | going to London | going to London,6,6,6
+test_172,9,Food and Household Activities,mayoritas,3,fast food | lunch | lunch,14,9,9
+test_173,14,Food Ordering,mayoritas,3,ordering food | ordering food | order food,14,14,14
+test_174,14,Food Ordering,mayoritas,3,ordering food | ordering the food. | order food,14,14,14
+test_175,9,Food and Household Activities,mayoritas,3,breakfast egg | having breakfast | making eggs,9,9,9
+test_176,3,Transportation and Travel,mayoritas,3,taxi conversation | taxi | taxi talk,3,3,7
+test_177,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,tourist photo taking | taking a picture | an American policeman,2,2,2
+test_178,4,Accommodation and Hospitality,mayoritas,3,hotel reservation | booking a hotel | book a hotel,4,4,2
+test_179,13,Communication and Technology,mayoritas,3,visa application | applying visa | visa application,13,12,13
+test_18,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,feeling sick | at school | physical test,18,17,0
+test_180,1,Plans and Meetings,mayoritas,3,meeting refusal | out for drink | date,1,6,1
+test_181,15,Shopping,mayoritas,3,online shopping | online shopping. | online shopping,15,15,15
+test_182,0,Work and Education,mayoritas,3,accounting process | accounting process. | accounting,0,0,5
+test_183,10,Social Events and Invitations,mayoritas,3,holiday travel | holiday trip | holiday,10,10,10
+test_184,4,Accommodation and Hospitality,seri_jarak_centroid,3,video rental | renting movies | movie rental,13,16,4
+test_185,3,Transportation and Travel,mayoritas,3,express delivery | parcel | parcel,3,3,3
+test_186,4,Accommodation and Hospitality,mayoritas,3,airport accommodation | flight delay | airport hotel,4,3,4
+test_187,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,friend's meal | repaying the favor | repay a treat,9,17,2
+test_188,18,Health and Medicine,mayoritas,3,pressure release | feeling stressed | insomnia,17,18,18
+test_189,9,Food and Household Activities,mayoritas,3,kitchen decoration | kitchen redecoration. | kitchen renovation,9,9,4
+test_19,15,Shopping,mayoritas,3,buying a phone | shopping | shopping,13,15,15
+test_190,0,Work and Education,mayoritas,3,impression of professor | new teacher | new teacher,0,0,0
+test_191,8,Sports and Leisure,mayoritas,3,test results | test results | test results,8,8,8
+test_192,0,Work and Education,mayoritas,3,students welfare club | pocket money | students welfare club,0,5,0
+test_193,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,package mailing | sending a package | mail a package,5,2,2
+test_194,13,Communication and Technology,mayoritas,3,finding phone | looking for phone | cellphone,13,6,13
+test_195,7,Casual Chitchat,seri_jarak_centroid,3,social conversation | cities | tourism,7,17,3
+test_196,1,Plans and Meetings,mayoritas,3,vacation plan | summer vacation plan | summer vacation,1,1,10
+test_197,14,Food Ordering,mayoritas,3,milk-delivery experience | terrible experience | deliver milk,14,16,14
+test_198,19,Job Interviews,mayoritas,3,employee conversation | employee experience | job,19,0,19
+test_199,17,Mixed Topics B (Services and Situations),mayoritas,3,banking | open an account | current account,5,17,17
+test_2,12,Complaints and Inquiries,mayoritas,3,divorce | divorce | discuss divorce,12,12,12
+test_20,0,Work and Education,mayoritas,3,new job | employment | job description,17,0,0
+test_200,9,Food and Household Activities,mayoritas,3,Chinese cuisine | Chinese cuisine | Chinese cuisine,9,9,9
+test_201,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,shipment | reach an agreement | sign an agreement,3,17,1
+test_202,9,Food and Household Activities,mayoritas,3,broken lamp | broken lamp | broken lamp,9,9,9
+test_203,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,company presentation | the goals | goals,0,17,8
+test_204,1,Plans and Meetings,mayoritas,3,holiday plan | holiday plan | holiday plan,1,1,1
+test_205,3,Transportation and Travel,mayoritas,3,car | reservation issues | car reservation,3,1,3
+test_206,8,Sports and Leisure,mayoritas,3,relaxation | card games | play card games,18,8,8
+test_207,1,Plans and Meetings,mayoritas,3,week schedule | meeting arrangements | meetings schedule,1,1,1
+test_208,0,Work and Education,mayoritas,3,geography | a map | geography,0,2,0
+test_209,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,hotel service | change the room | change a room,4,17,2
+test_21,19,Job Interviews,mayoritas,3,job interview | job interview | job interview,19,19,19
+test_210,12,Complaints and Inquiries,mayoritas,3,notice | careless workmen | notice,12,11,12
+test_211,13,Communication and Technology,seri_jarak_centroid,3,farewell | moment of departure | phone number,10,17,13
+test_212,18,Health and Medicine,mayoritas,3,workplace | Dick's health health | health,18,18,18
+test_213,6,Requests and Directions,mayoritas,3,employee's right | overtime working | job,6,6,19
+test_214,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,having an affair | infidelity | extramarital relationship,2,11,16
+test_215,18,Health and Medicine,mayoritas,3,eating habit | diet | diet,18,18,18
+test_216,6,Requests and Directions,seri_jarak_centroid,3,parting | leaving | leave someone,11,17,6
+test_217,17,Mixed Topics B (Services and Situations),mayoritas,3,in the library | in the library | use the library,17,17,17
+test_218,0,Work and Education,seri_jarak_centroid,3,leisure time | good weather | weather,0,6,3
+test_219,17,Mixed Topics B (Services and Situations),mayoritas,3,in the museum | break the rules | museum,17,17,4
+test_22,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,changing the steak | at a restaurant | restaurant service,17,2,4
+test_220,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,bank loan | request a loan | request a loan,5,2,2
+test_221,0,Work and Education,mayoritas,3,project presentation | a successful presentation | work,0,2,0
+test_222,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,exercising | jog | run,18,11,17
+test_223,6,Requests and Directions,seri_jarak_centroid,3,asking restaurant's information | ask for information | restaurant,13,6,4
+test_224,6,Requests and Directions,mayoritas,3,appointment | have lunch | have lunch,12,6,6
+test_225,4,Accommodation and Hospitality,mayoritas,3,restaurant reservation | reserve a table | restaurant,4,2,4
+test_226,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,in the restaurant | no tips | leave a tip,17,6,2
+test_227,8,Sports and Leisure,mayoritas,3,sports | popular sports | popular sports,8,8,8
+test_228,3,Transportation and Travel,mayoritas,3,flight reservation | a flight reservation | flight reservation,3,3,3
+test_229,10,Social Events and Invitations,mayoritas,3,family visit | Disney World | visit grandmother,10,8,10
+test_23,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,Nobel Prize | surprising news | win a prize,10,7,2
+test_230,8,Sports and Leisure,mayoritas,3,travel plan | Australia | Australia,1,8,8
+test_231,18,Health and Medicine,mayoritas,3,exercise habits | exercise | exercise,18,18,18
+test_232,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,past experience | the places | move,0,17,6
+test_233,15,Shopping,seri_jarak_centroid,3,shopping | a new suit | new suit,15,2,17
+test_234,8,Sports and Leisure,mayoritas,3,event | cycle tour | cycle tour,8,8,8
+test_235,17,Mixed Topics B (Services and Situations),mayoritas,3,at the bar | at the bar | drink,17,17,9
+test_236,11,Personal and Daily Life,mayoritas,3,casual conversation | bungee jumping | bungee jump,7,11,11
+test_237,13,Communication and Technology,seri_jarak_centroid,3,academic research | Normandy Landing | internet search,0,3,13
+test_238,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,gym exercise | at the gym | traning machine,18,17,13
+test_239,4,Accommodation and Hospitality,mayoritas,3,car parking | parking | parking structure,3,4,4
+test_24,19,Job Interviews,mayoritas,3,job interview | job interview | job interview,19,19,19
+test_240,11,Personal and Daily Life,mayoritas,3,paycheck | questions about paycheck | paycheck,11,6,11
+test_241,9,Food and Household Activities,mayoritas,3,make a purchase | vending machine | vending machine,2,9,9
+test_242,16,Personal Relationships and Entertainment,mayoritas,3,Internet relationship | online romance | girlfriend,13,16,16
+test_243,4,Accommodation and Hospitality,mayoritas,3,apartment visit | new furniture | suite visit,4,4,10
+test_244,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,exercising | an exercise schedule | exercise schedule,18,17,1
+test_245,0,Work and Education,mayoritas,3,enrolling courses | a science course | science course,0,0,0
+test_246,16,Personal Relationships and Entertainment,mayoritas,3,green life | a greener life | green life,16,2,16
+test_247,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,job complaint | Christmas is coming | sell gifts,12,17,5
+test_248,18,Health and Medicine,mayoritas,3,healthy eating | Sue's birthday party | diet,18,10,18
+test_249,15,Shopping,mayoritas,3,buying summer clothes | shopping | shopping,5,15,15
+test_25,18,Health and Medicine,mayoritas,3,drinking | drinking | discuss drinking,18,18,1
+test_250,3,Transportation and Travel,mayoritas,3,air ticket | booking a flight | ticket pickup,3,3,3
+test_251,10,Social Events and Invitations,mayoritas,3,Easter | festival celebration | Easter activity,10,10,10
+test_252,0,Work and Education,seri_jarak_centroid,3,bad habits | child education | kids problems addressing,18,0,6
+test_253,0,Work and Education,mayoritas,3,bachelor party | bachelor party | bachelor party plan,0,0,1
+test_254,1,Plans and Meetings,mayoritas,3,ballot card | vote | voting,13,1,1
+test_255,7,Casual Chitchat,seri_jarak_centroid,3,get sacked | downsizing | gossip among colleagues,6,11,7
+test_256,16,Personal Relationships and Entertainment,mayoritas,3,marriage and divorce | marriage | Chinese-Style Divorce,16,16,16
+test_257,1,Plans and Meetings,mayoritas,3,budget | travel plan | financial budget plan,1,1,1
+test_258,7,Casual Chitchat,mayoritas,3,Mary is married | surprising news | friend news sharing,16,7,7
+test_259,6,Requests and Directions,seri_jarak_centroid,3,borrowing money | asking for help | daily conversation,5,6,7
+test_26,9,Food and Household Activities,mayoritas,3,preparing the picnic | picnic preparation | picnic preparing,17,9,9
+test_260,5,Finance and Transactions,mayoritas,3,companies' conglomeration | company merger | companies competition,5,5,5
+test_261,0,Work and Education,mayoritas,3,different impressions | new colleague | individual impression,0,17,0
+test_262,1,Plans and Meetings,mayoritas,3,meeting | business meeting | meeting description,1,1,1
+test_263,0,Work and Education,mayoritas,3,pilgrimage | religion | religion pilgrims,10,0,0
+test_264,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,crush | having a crush | secret love,18,2,16
+test_265,1,Plans and Meetings,seri_jarak_centroid,3,relieving anger | anger relief | anger relief ideas,18,12,1
+test_266,16,Personal Relationships and Entertainment,mayoritas,3,family members | family visit | family relationships,16,10,16
+test_267,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,congratulations on winning | congratulation | congratulations,17,11,10
+test_268,15,Shopping,mayoritas,3,presents | shopping | shopping,16,15,15
+test_269,13,Communication and Technology,mayoritas,3,SIM card | international phone call | phone call problem,13,13,13
+test_27,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,a nice holiday | holiday | social meeting,2,10,1
+test_270,19,Job Interviews,seri_jarak_centroid,3,salary | job interview | work benefits negotiation,5,19,0
+test_271,16,Personal Relationships and Entertainment,mayoritas,3,personality | personality | individual impression,16,16,0
+test_272,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,buying a house | buying a house | estate information inquiry,2,2,12
+test_273,19,Job Interviews,seri_jarak_centroid,3,samples | transaction | office conversation,18,5,19
+test_274,6,Requests and Directions,mayoritas,3,bus route | asking for direction | ask for directions,3,6,6
+test_275,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,a lift | offering help | daily conversation,2,6,7
+test_276,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,check-up in hospital | check-up | physical examination,17,6,0
+test_277,17,Mixed Topics B (Services and Situations),mayoritas,3,Client Services. | trouble during travel | lost and found,13,17,17
+test_278,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,nap | taking a rest | daily conversation,11,2,7
+test_279,14,Food Ordering,mayoritas,3,food ordering | in a restaurant | food ordering,14,2,14
+test_28,3,Transportation and Travel,mayoritas,3,withdrawal trouble | ATM accident | ATM accident,1,3,3
+test_280,6,Requests and Directions,seri_jarak_centroid,3,waiting for food | in a restaurant | wait for order,14,2,6
+test_281,16,Personal Relationships and Entertainment,mayoritas,3,singing | having fun | social activity,16,16,0
+test_282,16,Personal Relationships and Entertainment,mayoritas,3,movie theatre | industry survival | movie theatre destiny,16,0,16
+test_283,15,Shopping,mayoritas,3,dress | shopping | shopping,9,15,15
+test_284,5,Finance and Transactions,seri_jarak_centroid,3,money | asking for allowance | allowance day,5,6,10
+test_285,10,Social Events and Invitations,mayoritas,3,birthday party | getting an invitation | birthday information,10,2,10
+test_286,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,sending package | sending a package | mailing and shopping,5,2,15
+test_287,3,Transportation and Travel,mayoritas,3,natural disaster | natural disaster | opinion torwards earthquake,3,3,12
+test_288,3,Transportation and Travel,mayoritas,3,weather | weather | chat on weather,3,3,7
+test_289,1,Plans and Meetings,seri_jarak_centroid,3,Olympic Games souvenirs | buying souvenirs | gift choice discussion,8,5,1
+test_29,0,Work and Education,mayoritas,3,communication strategy | social skill | communication strategy,0,0,0
+test_290,15,Shopping,mayoritas,3,buying a pan | shopping | shopping,2,15,15
+test_291,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,appointment after work | workplace | leisure time conversation,17,18,7
+test_292,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,office visiting | government service | Washington bureaucrats lifestyle,4,17,7
+test_293,1,Plans and Meetings,mayoritas,3,introducing new friend | gathering | social meeting,2,1,1
+test_294,6,Requests and Directions,seri_jarak_centroid,3,illness | sick leave | sickness inquiry,18,6,12
+test_295,14,Food Ordering,seri_jarak_centroid,3,food preparation | doing chores | meal preparation,14,6,9
+test_296,3,Transportation and Travel,mayoritas,3,unpleasant bus trip | bus ride | meeting up,3,3,1
+test_297,19,Job Interviews,mayoritas,3,job interview | job interview | work interview,19,19,19
+test_298,1,Plans and Meetings,seri_jarak_centroid,3,picnic | appointment | picnic plan,9,12,1
+test_299,17,Mixed Topics B (Services and Situations),mayoritas,3,water the garden | invitation for tea | water the garden,17,10,17
+test_3,10,Social Events and Invitations,mayoritas,3,birthday party | birthday party | birthday party,10,10,10
+test_30,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,break from job | take a break | buy a drink,6,2,2
+test_300,1,Plans and Meetings,mayoritas,3,scedule a meeting | emergency meeting | an emergency meeting,1,1,1
+test_301,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,letter | posting a letter | a letter,12,2,2
+test_302,18,Health and Medicine,mayoritas,3,clinic | see a doctor | prescribe some medine,18,2,18
+test_303,0,Work and Education,mayoritas,3,art shop | arts and crafts | Chinese arts,4,0,0
+test_304,4,Accommodation and Hospitality,mayoritas,3,Eiffel Tower | tour guide | Eiffel Tower,4,8,4
+test_305,7,Casual Chitchat,mayoritas,3,casual talk | daily conversation | Brian in America,7,7,17
+test_306,6,Requests and Directions,mayoritas,3,go home | worry about someone | don't worry him,6,6,6
+test_307,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,trouble warning | warning | a warning,6,13,2
+test_308,16,Personal Relationships and Entertainment,mayoritas,3,relationship | love life | a perfect match,16,16,2
+test_309,17,Mixed Topics B (Services and Situations),mayoritas,3,London | tour discussion | a historic city,17,1,17
+test_31,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,decide the time | peer work | schedule making,17,0,1
+test_310,8,Sports and Leisure,mayoritas,3,favorite course | discuss courses | favorite course,8,0,8
+test_311,9,Food and Household Activities,mayoritas,3,baby shower | baby shower | a baby shower,9,9,2
+test_312,6,Requests and Directions,mayoritas,3,going to China | invitation | go to China,6,10,6
+test_313,10,Social Events and Invitations,mayoritas,3,daily encounter | farewell | goodbye,7,10,10
+test_314,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,motorcycle or bicycle | discuss motorcycles | a motorcycle,3,1,2
+test_315,0,Work and Education,mayoritas,3,language | language competence | a trilingual speaker,0,0,2
+test_316,13,Communication and Technology,mayoritas,3,phone call | phone call | leave a message,13,13,2
+test_317,3,Transportation and Travel,mayoritas,3,flight cancellation | airport service | cancelled flight,3,3,3
+test_318,16,Personal Relationships and Entertainment,mayoritas,3,Burger Queen | discuss food | Burger Queen,16,14,16
+test_319,3,Transportation and Travel,mayoritas,3,luggage | lugggage service | luggage,3,13,3
+test_32,19,Job Interviews,mayoritas,3,interview workshop | interview preparation | interview workshop,19,19,19
+test_320,9,Food and Household Activities,mayoritas,3,drinks | discuss drinks | drink water,9,14,9
+test_321,1,Plans and Meetings,mayoritas,3,reschedule an appointment | appointment change | cancel the appointment,1,1,1
+test_322,9,Food and Household Activities,mayoritas,3,leather shoes | shopping | tight shoes,9,15,9
+test_323,1,Plans and Meetings,mayoritas,3,project report | project report | a project report,1,1,2
+test_324,14,Food Ordering,mayoritas,3,order pizza | food order | a pizza order,14,14,2
+test_325,14,Food Ordering,seri_jarak_centroid,3,dinner | restaurant service | food for dinner,10,4,14
+test_326,17,Mixed Topics B (Services and Situations),mayoritas,3,house introduction | house introduction | a house,17,17,2
+test_327,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,personal stereo problems | after-sales service | exchange goods,13,17,5
+test_328,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,dormitory deposit | discuss accommodation | on-campus housing,4,1,17
+test_329,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,book note | worthy signatures | books with signature,16,12,2
+test_33,16,Personal Relationships and Entertainment,mayoritas,3,actor's feelings | shooting | acting,16,8,16
+test_330,4,Accommodation and Hospitality,mayoritas,3,restaurant | restaurant service | in a restaurant,4,4,2
+test_331,13,Communication and Technology,mayoritas,3,mail | post service | different mails,13,13,13
+test_332,12,Complaints and Inquiries,mayoritas,3,letter | read letter | a letter,12,12,2
+test_333,13,Communication and Technology,mayoritas,3,computer | discuss computers | access to computer,13,13,13
+test_334,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,picnic | discuss weather | have a picnic,9,1,2
+test_335,6,Requests and Directions,seri_jarak_centroid,3,reference | information service | find some information,0,13,6
+test_336,14,Food Ordering,seri_jarak_centroid,3,order food | restaurant service | in a restaurant,14,4,2
+test_337,14,Food Ordering,mayoritas,3,order food | restaurant service | order some food,14,4,14
+test_338,14,Food Ordering,mayoritas,3,order food | restaurant service | order some food,14,4,14
+test_339,12,Complaints and Inquiries,mayoritas,3,ask questions | ask questions | ask imaginary questions,12,12,6
+test_34,10,Social Events and Invitations,mayoritas,3,greetings | a short visit | farewell,10,2,10
+test_340,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,pet | puppy picture | a new puppy,9,16,2
+test_341,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,new bike | buy bikes | a new bike,3,5,2
+test_342,11,Personal and Daily Life,mayoritas,3,haj | discuss pilgrimages | Pilgrimages,11,1,11
+test_343,17,Mixed Topics B (Services and Situations),mayoritas,3,city history | introduce the city | a historical place,17,17,2
+test_344,0,Work and Education,mayoritas,3,environment problems | environment problems | environment problems,0,0,0
+test_345,13,Communication and Technology,mayoritas,3,chat online | online relationship | A strange guy,13,13,2
+test_346,0,Work and Education,mayoritas,3,practice | future plan | job training,0,1,0
+test_347,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,rent car | car rental | rent a car,4,3,2
+test_348,1,Plans and Meetings,mayoritas,3,New York | tour recommendation | trip plans,17,1,1
+test_349,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,develop a film | develop a film | Ask for help,2,2,6
+test_35,1,Plans and Meetings,seri_jarak_centroid,3,feeling tired | chat | social meeting,18,7,1
+test_350,3,Transportation and Travel,mayoritas,3,flight delay | filght delay | Delayed flight,3,12,3
+test_351,6,Requests and Directions,mayoritas,3,ask directions | ask the way | Ask the way,6,6,6
+test_352,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,read newspaper | asking news | Read the paper,7,19,17
+test_353,8,Sports and Leisure,mayoritas,3,computer games | computer games | Computer games,8,8,8
+test_354,10,Social Events and Invitations,mayoritas,3,entertainment after dinner | friends outgoing | entertainment after dinner,10,16,10
+test_355,14,Food Ordering,mayoritas,3,order food | ordering food | In the restaurant,14,14,17
+test_356,0,Work and Education,mayoritas,3,guiding experience | guiding experience | Guiding experiences,0,0,0
+test_357,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,confirm a reservation | hotel check-in | confirm a reservation,2,4,2
+test_358,13,Communication and Technology,mayoritas,3,telephone chat | colleague call | a phone call,13,19,13
+test_359,10,Social Events and Invitations,mayoritas,3,invitation | hangout invitation | Refuse the invitations,10,10,6
+test_36,1,Plans and Meetings,mayoritas,3,demonstration | political demonstration | discuss demonstrations,1,1,1
+test_360,8,Sports and Leisure,mayoritas,3,baseball game | baseball game | Watch a game,8,8,2
+test_361,0,Work and Education,mayoritas,3,gratitude | appreciation | appreciation,10,0,0
+test_362,0,Work and Education,mayoritas,3,finance | natural resources | Exploit natural resources,1,0,0
+test_363,0,Work and Education,mayoritas,3,art exhibition | arts | Exhibition of art,8,0,0
+test_364,6,Requests and Directions,seri_jarak_centroid,3,check out | library borrowing | At the library,6,5,17
+test_365,8,Sports and Leisure,mayoritas,3,bowling rules | bowling rules | Bowling games,8,8,8
+test_366,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,service consultation | bank service consultation | new service introduction,13,1,17
+test_367,3,Transportation and Travel,mayoritas,3,luggage storage | luggage storage | Leave the luggage,3,3,17
+test_368,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,restaurant | buffet | a buffet,4,9,2
+test_369,5,Finance and Transactions,mayoritas,3,personal loan | study loan | Personal loans,5,0,5
+test_37,12,Complaints and Inquiries,mayoritas,3,fault | regret | discuss safety,12,12,1
+test_370,16,Personal Relationships and Entertainment,mayoritas,3,English songs | English songs | English songs,16,16,16
+test_371,19,Job Interviews,mayoritas,3,Job interview | job interview | An interview,19,19,19
+test_372,12,Complaints and Inquiries,mayoritas,3,inquiry email | interview results inquiry | Letter of inquiry,12,19,12
+test_373,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,house tour | house visiting | An interesting house,17,4,2
+test_374,3,Transportation and Travel,mayoritas,3,luggage storage | luggage storage | Leave the baggage,3,3,17
+test_375,13,Communication and Technology,mayoritas,3,scam website | scam website | A fishy website,13,13,2
+test_376,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,lab building | school new building | building planning,4,17,1
+test_377,5,Finance and Transactions,mayoritas,3,credit card | credit card | A credit card,5,5,2
+test_378,1,Plans and Meetings,mayoritas,3,arrangements | trip arrangement | Visit a village,1,1,2
+test_379,16,Personal Relationships and Entertainment,mayoritas,3,young mother | single mother | An interview,16,16,19
+test_38,0,Work and Education,mayoritas,3,study partners | study partners | discuss school life,0,0,0
+test_380,5,Finance and Transactions,mayoritas,3,stamp | stamp collecting | Collect stamps,5,5,5
+test_381,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,green life | company development process | A successful businessman,16,0,2
+test_382,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,murder | dead case | A murder,12,17,2
+test_383,10,Social Events and Invitations,seri_jarak_centroid,3,trip | city visiting | city sightseeing,10,17,4
+test_384,1,Plans and Meetings,mayoritas,3,plan for tonight | date | spend time together,1,1,6
+test_385,0,Work and Education,seri_jarak_centroid,3,take medicine | dotor advice | uneffective medicine,0,12,18
+test_386,5,Finance and Transactions,mayoritas,3,borrow money | money borrowing | lend money,5,5,5
+test_387,0,Work and Education,mayoritas,3,perseverance | handwriting practice | practice handwriting,11,0,0
+test_388,11,Personal and Daily Life,mayoritas,3,eyelash curler | eyelash curling | an eyelash curler,11,11,11
+test_389,0,Work and Education,mayoritas,3,driving courses | driving course | driving courses,0,3,0
+test_39,0,Work and Education,mayoritas,3,enrolling in course | course enrollment | course enrollment,0,0,0
+test_390,0,Work and Education,mayoritas,3,piano teacher | piano learning | a piano teacher,0,0,2
+test_391,19,Job Interviews,mayoritas,3,job interview | job interview | an impressive interview,19,19,2
+test_392,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,report due | illness | a bad headache,17,18,2
+test_393,10,Social Events and Invitations,mayoritas,3,Christmas | Christmas activity | Christmas trip,10,10,10
+test_394,1,Plans and Meetings,mayoritas,3,weekend activities | weedend activities | weekend activities,1,0,1
+test_395,5,Finance and Transactions,mayoritas,3,borrow money | job looking | borrow some money,5,6,5
+test_396,1,Plans and Meetings,seri_jarak_centroid,3,dress code | conference dressing | dress codes,13,1,9
+test_397,10,Social Events and Invitations,mayoritas,3,holiday | holiday camp | camp,10,10,1
+test_398,12,Complaints and Inquiries,mayoritas,3,ask admission requirements | start a business | ask admission requirements,12,2,12
+test_399,6,Requests and Directions,mayoritas,3,ask for leave | ask for leave | time off request,6,6,17
+test_4,8,Sports and Leisure,mayoritas,3,Olympic Stadium | sports stadium | Olympic Stadium,8,8,8
+test_40,17,Mixed Topics B (Services and Situations),mayoritas,3,changing the pendant | returning product | post-sales service,17,17,13
+test_400,5,Finance and Transactions,mayoritas,3,renting problem | renting problem | renting problem,5,5,5
+test_401,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,collect a L / C | letter of credit | collection service,2,17,13
+test_402,5,Finance and Transactions,mayoritas,3,disappeared purse | purse finding | lose and look for,5,5,6
+test_403,9,Food and Household Activities,mayoritas,3,wash the dishes | washing dishes | household chores division,9,9,0
+test_404,7,Casual Chitchat,seri_jarak_centroid,3,special talk | love confirmation | couple talk,6,16,7
+test_405,0,Work and Education,mayoritas,3,social problems | social problems | social problem discussion,0,0,0
+test_406,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,party costume | party's costume choice | shopping for party costume,10,16,17
+test_407,16,Personal Relationships and Entertainment,mayoritas,3,night life | nightclub dancing | night life,16,8,16
+test_408,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,discussion of becoming a farmer | plan to run a farm | farming life discussion,2,2,0
+test_409,14,Food Ordering,mayoritas,3,happy hour special | ordering food | food ordering,6,14,14
+test_41,8,Sports and Leisure,seri_jarak_centroid,3,clothes and games | quarrel | argument,8,11,12
+test_410,1,Plans and Meetings,mayoritas,3,discuss an argument | discuss friends' arguement | introspection in friendship,1,1,16
+test_411,6,Requests and Directions,mayoritas,3,ask the way | aske the way | ask for directions,6,17,6
+test_412,14,Food Ordering,mayoritas,3,fast food culture | fast food culture | discussing opinions,14,14,12
+test_413,17,Mixed Topics B (Services and Situations),mayoritas,3,take a bus | public order | public order,2,17,17
+test_414,8,Sports and Leisure,seri_jarak_centroid,3,terrorist attacks | 9-11 event | 9-11 memory,12,8,13
+test_415,17,Mixed Topics B (Services and Situations),mayoritas,3,move to Minnesota | new neighbour | neighbors' first meet,17,17,17
+test_416,9,Food and Household Activities,mayoritas,3,order some food | ordering dishes | ordering dishes,14,9,9
+test_417,6,Requests and Directions,mayoritas,3,dialogue before bedtime | conversation before sleep | chat before sleep,1,6,6
+test_418,1,Plans and Meetings,mayoritas,3,make an appointment | meeting appointment | meet-up schedule,2,1,1
+test_419,10,Social Events and Invitations,mayoritas,3,anniversary gift | selecting gift | shop a anniversary gift,10,10,2
+test_42,6,Requests and Directions,mayoritas,3,choosing a job | search for job | job choices,2,6,6
+test_420,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,shop a new car | car trading | shop a new car,2,3,2
+test_421,1,Plans and Meetings,mayoritas,3,salary discussion | company hiring | salary negotiation,1,5,1
+test_422,0,Work and Education,mayoritas,3,benifits introduction | benefits of service | service benefits introduction,0,17,0
+test_423,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,make a sandwich | food suggestion | daily conversation,2,14,7
+test_424,18,Health and Medicine,mayoritas,3,blood test | blood drawing | blood check,18,18,18
+test_425,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,a power failure | solve power failure | repair power failure,2,6,17
+test_426,5,Finance and Transactions,mayoritas,3,rent issues | house rent problem | rent issues,5,4,5
+test_427,17,Mixed Topics B (Services and Situations),mayoritas,3,malfunctions in the office | problems for handyman | troubleshooting in office,17,6,17
+test_428,6,Requests and Directions,mayoritas,3,look for work | re-employment | job hunting,6,1,6
+test_429,17,Mixed Topics B (Services and Situations),mayoritas,3,describe the boss | comments on boss | description of boss,17,17,17
+test_43,1,Plans and Meetings,mayoritas,3,boring meeting | getting bored | boring meeting,1,6,1
+test_430,19,Job Interviews,mayoritas,3,job interview | job interview | qualification inquiry.,19,19,12
+test_431,5,Finance and Transactions,mayoritas,3,purchase a watch | watch buying | bargain,2,5,5
+test_432,6,Requests and Directions,mayoritas,3,ask for help | ask for help | ask for help,6,6,6
+test_433,0,Work and Education,mayoritas,3,job experiences | career experience | work experience sharing,0,8,0
+test_434,18,Health and Medicine,mayoritas,3,lose weight | weight control | slimming methods,18,18,18
+test_435,12,Complaints and Inquiries,mayoritas,3,a phone interview | inquiry  applicant | admission decision call,2,12,12
+test_436,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,take a taxi | taxi ride | conversation in car,2,3,17
+test_437,17,Mixed Topics B (Services and Situations),mayoritas,3,life in America | friend's chatting | experience in the U.S.,17,11,17
+test_438,0,Work and Education,mayoritas,3,physical examination | physical examination | annual physical examination,0,0,0
+test_439,16,Personal Relationships and Entertainment,mayoritas,3,pipe dreams | fantasy | future wish discussion,16,16,1
+test_44,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,buying a house | buying a house | buy a house,2,2,2
+test_440,6,Requests and Directions,seri_jarak_centroid,3,premarital phobia | fear for marriage | marriage anxiety,11,6,18
+test_441,5,Finance and Transactions,mayoritas,3,business cards | business card printing | cards printing-up transaction,5,13,5
+test_442,1,Plans and Meetings,mayoritas,3,trip arrangements | work schedule | trip arrangment discussion,1,1,1
+test_443,10,Social Events and Invitations,mayoritas,3,Thanksgiving dinner | Thanksgiving Day | Thanksgiving dinner invitation,10,10,10
+test_444,1,Plans and Meetings,mayoritas,3,plans for Saturday | asking for help | Saturday plan,1,6,1
+test_445,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,evening classes | evening class choice | evening class discussion,0,17,1
+test_446,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,dining options | choosing a restaurant | dinner arrangement,4,2,10
+test_447,1,Plans and Meetings,mayoritas,3,a driving test | driving plan | driving plan,2,1,1
+test_448,15,Shopping,mayoritas,3,shopping | shopping | buy the pen,15,15,2
+test_449,10,Social Events and Invitations,mayoritas,3,fundraiser | marathon fundraiser | fundraiser event,10,10,10
+test_45,0,Work and Education,mayoritas,3,job description | introduction | introduction,0,0,0
+test_450,6,Requests and Directions,mayoritas,3,ask for the way | ask for directions | ask for the way,6,6,6
+test_451,15,Shopping,mayoritas,3,shopping | shopping | shopping,15,15,15
+test_452,7,Casual Chitchat,seri_jarak_centroid,3,company influencing factors | influencing factors | business talk,0,18,7
+test_453,1,Plans and Meetings,mayoritas,3,starting time discussion | meeting timing discussion | work plan,1,1,1
+test_454,6,Requests and Directions,seri_jarak_centroid,3,trip recommendation | short tour advice | tour suggestion,1,6,8
+test_455,14,Food Ordering,mayoritas,3,order food | food order | order food,14,14,14
+test_456,10,Social Events and Invitations,mayoritas,3,discussion on lanterns | Lantern Festival appreciation | Lantern Festival,1,10,10
+test_457,10,Social Events and Invitations,mayoritas,3,invitation | celebration plan | celebration invitation,10,1,10
+test_458,10,Social Events and Invitations,mayoritas,3,farewell | farewell words | say goodbye,10,10,6
+test_459,0,Work and Education,mayoritas,3,work discussion | working life discussion | work talk,0,0,6
+test_46,16,Personal Relationships and Entertainment,mayoritas,3,favourite subjects | study | favorite subjects,16,0,16
+test_460,9,Food and Household Activities,mayoritas,3,bath using | instruction inquiry | use bath,9,12,9
+test_461,0,Work and Education,mayoritas,3,service book selection | book selection advice | buy books,0,0,5
+test_462,0,Work and Education,mayoritas,3,ask for teaching | voluntary teaching request | teach English,6,0,0
+test_463,6,Requests and Directions,seri_jarak_centroid,3,ticket service | ticket pickup | pick up ticket,13,3,6
+test_464,9,Food and Household Activities,mayoritas,3,cook | food preparation | dinner cooking,9,14,9
+test_465,6,Requests and Directions,mayoritas,3,instructions on calling | instruction on phones | seek help,6,13,6
+test_466,0,Work and Education,mayoritas,3,EDD's job service | job-hunting guidance | job consultation,0,0,0
+test_467,17,Mixed Topics B (Services and Situations),mayoritas,3,second-hand goods discussion | second-hand goods discussion | second-hand goods,17,17,17
+test_468,14,Food Ordering,mayoritas,3,leftover food discussion | food culture difference | food habit,14,14,14
+test_469,1,Plans and Meetings,mayoritas,3,bargain discussion | bargain tradition discussion | shopping complain,1,1,15
+test_47,6,Requests and Directions,mayoritas,3,weekend work | offering help | do chores,1,6,6
+test_470,19,Job Interviews,mayoritas,3,interview | employment requests | interview,19,12,19
+test_471,17,Mixed Topics B (Services and Situations),mayoritas,3,bank account service | bank account opening-up | open bank account,5,17,17
+test_472,5,Finance and Transactions,mayoritas,3,discount coupons | discount coupon instruction | get discount coupons,5,5,5
+test_473,6,Requests and Directions,seri_jarak_centroid,3,gratitude | child care | look after kid,10,18,6
+test_474,5,Finance and Transactions,mayoritas,3,ticket service | train ticket repay | buy ticket,13,5,5
+test_475,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,air travel discussion | air travel advise | well-being on flight,1,3,17
+test_476,6,Requests and Directions,mayoritas,3,job discussion | job offer | change job,19,6,6
+test_477,3,Transportation and Travel,mayoritas,3,car accident discussion | accident description | car accident talk,3,3,3
+test_478,0,Work and Education,mayoritas,3,business experience sharing | career experience sharing | interview,0,0,19
+test_479,16,Personal Relationships and Entertainment,seri_jarak_centroid,3,age discussion | conversation about age | argument,0,16,12
+test_48,1,Plans and Meetings,seri_jarak_centroid,3,coldness | temperature | discuss weather,11,18,1
+test_480,4,Accommodation and Hospitality,mayoritas,3,restaurant service | food ordering | restaurant,4,14,4
+test_481,4,Accommodation and Hospitality,seri_jarak_centroid,3,room arrangement discussion | division of furniture | room,1,17,4
+test_482,13,Communication and Technology,mayoritas,3,library service | library card application | library card,13,13,13
+test_483,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,office conversation | working day description | work talk,19,17,6
+test_484,0,Work and Education,mayoritas,3,life skills | life skills | life skills,0,0,0
+test_485,7,Casual Chitchat,mayoritas,3,daily casual talk | daily casual talk | greetings,7,7,10
+test_486,0,Work and Education,mayoritas,3,work requirements | work requirements | work talk,0,0,6
+test_487,10,Social Events and Invitations,mayoritas,3,birthday party preparation | party preparation | birthday party,10,1,10
+test_488,0,Work and Education,mayoritas,3,introduce; business | introduction among strangers | self introduce,0,16,0
+test_489,6,Requests and Directions,seri_jarak_centroid,3,conversation about birds | countryside tour | complaints,6,8,12
+test_49,16,Personal Relationships and Entertainment,mayoritas,3,actor's feelings | shooting | acting,16,8,16
+test_490,14,Food Ordering,mayoritas,3,lunch service | food ordering | order food,4,14,14
+test_491,3,Transportation and Travel,mayoritas,3,travel packing | luggage packing | pre-travel talk,3,3,7
+test_492,1,Plans and Meetings,mayoritas,3,holiday plan | holiday plan discussion | holiday plan,1,1,1
+test_493,7,Casual Chitchat,seri_jarak_centroid,3,cinema conversation | spare-time entertainment discussion | entertainment plan,16,7,1
+test_494,7,Casual Chitchat,seri_jarak_centroid,3,robbery | caring words | casual talk,12,16,7
+test_495,8,Sports and Leisure,mayoritas,3,video game invitation | entertainment activity schedule | play game,8,1,8
+test_496,0,Work and Education,seri_jarak_centroid,3,conversation about interest | work experience | country music,6,0,8
+test_497,16,Personal Relationships and Entertainment,seri_jarak_centroid,3,campus conversation | campus life conversation | clothes washing,7,16,9
+test_498,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,house renting | finding a house | find a house,4,2,2
+test_499,10,Social Events and Invitations,mayoritas,3,party invitation | promotion party invitation | party invitation,10,1,10
+test_5,1,Plans and Meetings,mayoritas,3,business plan | business plan | business plan,1,1,1
+test_50,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,taxi ride | take a taxi | take a taxi,3,2,2
+test_51,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,bus stop conversation | discussion | get a transfer,3,1,2
+test_52,6,Requests and Directions,seri_jarak_centroid,3,company visit | questions about company | company surroundings,1,6,17
+test_53,16,Personal Relationships and Entertainment,mayoritas,3,informal private chat | love life | Lulu and Vic,7,16,16
+test_54,13,Communication and Technology,mayoritas,3,phone call | call | phone call,13,6,13
+test_55,6,Requests and Directions,mayoritas,3,ask directions | ask way | show the way,6,6,17
+test_56,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,lose passport | lost things | lose the passport,5,6,17
+test_57,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,book an appointment | appointment | calling from office,2,12,17
+test_58,7,Casual Chitchat,mayoritas,3,gossip | gossip | surprising marrying news,7,7,7
+test_59,16,Personal Relationships and Entertainment,seri_jarak_centroid,3,party chat | party conversation | party and girl,7,1,16
+test_6,9,Food and Household Activities,mayoritas,3,chicken pox | contagious disease | chicken pox,9,18,9
+test_60,8,Sports and Leisure,mayoritas,3,favorite class | conversation about school | favorite class,8,0,8
+test_61,7,Casual Chitchat,seri_jarak_centroid,3,weather and season | conversation about weather | heavy rain,8,7,3
+test_62,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,movie selection | movie invitation | watch a movie,16,10,2
+test_63,0,Work and Education,mayoritas,3,school visit | school | show around the school,0,0,17
+test_64,18,Health and Medicine,mayoritas,3,pregnancy | pregnancy | pregnancy,18,18,18
+test_65,16,Personal Relationships and Entertainment,mayoritas,3,gossip | couple | perfect couple,7,16,16
+test_66,13,Communication and Technology,mayoritas,3,system upgrade | system upgrade | upgrading system,13,13,0
+test_67,2,Mixed Topics A (Activities and Arrangements),seri_jarak_centroid,3,taxi conversation | taxi talk | a nice talk,3,7,2
+test_68,18,Health and Medicine,mayoritas,3,weight | lose weight | lose weight,18,18,18
+test_69,4,Accommodation and Hospitality,mayoritas,3,restaurant dinner | restaurant | table reservation,4,4,4
+test_7,6,Requests and Directions,mayoritas,3,bill | checking out | check out,1,6,6
+test_70,3,Transportation and Travel,mayoritas,3,plant visit | plant | plant,1,3,3
+test_71,19,Job Interviews,seri_jarak_centroid,3,career | work talk | work interview,8,6,19
+test_72,15,Shopping,mayoritas,3,stationery shopping | shopping | shopping list,15,15,15
+test_73,0,Work and Education,mayoritas,3,job application | job application | job hunting,0,0,6
+test_74,15,Shopping,mayoritas,3,shopping budget | budget | shopping budget,15,1,15
+test_75,17,Mixed Topics B (Services and Situations),seri_jarak_centroid,3,bus to hospital | talks on bus | take the bus,3,1,17
+test_76,1,Plans and Meetings,mayoritas,3,reserve an appointment | time schedule | schedule,17,1,1
+test_77,8,Sports and Leisure,mayoritas,3,tour guide service | tour guide | tour guide,8,8,8
+test_78,19,Job Interviews,mayoritas,3,job interview | work conversation | work interview,19,19,19
+test_79,1,Plans and Meetings,mayoritas,3,sign an agreement | agreement | agreement,1,1,1
+test_8,12,Complaints and Inquiries,mayoritas,3,reconsider the divorce | divorce | divorce,12,12,12
+test_80,3,Transportation and Travel,mayoritas,3,car accident | car accident | car accident,3,3,3
+test_81,6,Requests and Directions,mayoritas,3,ask directions | ask for the way | show the way,6,6,17
+test_82,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,change room | change a room | change a room,6,2,2
+test_83,10,Social Events and Invitations,seri_jarak_centroid,3,arrangement | welcome | careful arrangement,1,10,12
+test_84,6,Requests and Directions,mayoritas,3,ask the way | ask way | show the way,6,6,17
+test_85,13,Communication and Technology,mayoritas,3,computer problem | computer problem advice | computer problem,13,13,13
+test_86,10,Social Events and Invitations,mayoritas,3,birthday gift | gift | buy a gift,10,10,2
+test_87,10,Social Events and Invitations,mayoritas,3,presentation | presentation | prepare a presentation,10,10,2
+test_88,0,Work and Education,mayoritas,3,country cultural difference | cultural difference | country differences,0,0,1
+test_89,10,Social Events and Invitations,mayoritas,3,vacation | vacation | vacation trip,10,10,10
+test_9,16,Personal Relationships and Entertainment,mayoritas,3,sound character | famous people | discuss Abraham Lincoln,16,16,1
+test_90,9,Food and Household Activities,mayoritas,3,fruit | picnic | picnic preparation,9,9,9
+test_91,2,Mixed Topics A (Activities and Arrangements),mayoritas,3,rent a car | car rental | rent a car,2,3,2
+test_92,12,Complaints and Inquiries,seri_jarak_centroid,3,smile | face expression | facial expression,16,12,18
+test_93,5,Finance and Transactions,mayoritas,3,sales review | success sales | financial gains,5,5,5
+test_94,5,Finance and Transactions,mayoritas,3,borrow money | borrow money | borrow money,5,5,5
+test_95,17,Mixed Topics B (Services and Situations),mayoritas,3,tipping | tipping in china | tipping in China,11,17,17
+test_96,11,Personal and Daily Life,mayoritas,3,roommate | roommate | make a move,11,11,2
+test_97,17,Mixed Topics B (Services and Situations),mayoritas,3,check out | pay the bill | pay the bill,6,17,17
+test_98,13,Communication and Technology,mayoritas,3,phone call | call | phone call,13,6,13
+test_99,12,Complaints and Inquiries,mayoritas,3,mistaken identity | identity | mistaken identity,12,12,12
